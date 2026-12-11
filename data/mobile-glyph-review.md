@@ -1,9 +1,9 @@
 # 移动端缺字审核
 
 上游版本：
-<pre>2026111401</pre>
+<pre>2026121103</pre>
 
-已扫描 2383 个译文 JSON 文件，发现 1 个缺字。
+已扫描 2416 个译文 JSON 文件，发现 2 个缺字。
 
 **发布已暂停，等待人工审核。**
 以下候选仅按字形相似度排序，不代表语义等价。请逐项确认并按需修改映射，
@@ -11,30 +11,48 @@
 
 分数为归一化位图差异，越小越相似。
 
-## U+2B689
-<pre>𫚉</pre>
-出现次数：9
+## U+75A3
+<pre>疣</pre>
+出现次数：1
 
 来源文件：
-<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/E907B.json</pre>
-<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/S532B.json</pre>
+<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/P10516.json</pre>
 
 原文上下文（最多三处，每处最多 65 个字符）：
-<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/E907B.json</pre>
-<pre>巨𫚉港船</pre>
-<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/E907B.json</pre>
-<pre>&lt;巨𫚉……好像在哪里听过……？&gt;</pre>
-<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/E907B.json</pre>
-<pre>这里是U公司的巨𫚉港船。</pre>
+<pre>LimbusCompany_Data/Lang/LLC_zh-CN/StoryData/P10516.json</pre>
+<pre>因那人的特征正是左嘴角上显眼的疣。</pre>
 
 候选字形：
-1. U+8679；差异 0.157176
-<pre>虹</pre>
-2. U+7F38；差异 0.179350
-<pre>缸</pre>
-3. U+7D05；差异 0.199632
-<pre>紅</pre>
-4. U+91D8；差异 0.208708
-<pre>釘</pre>
-5. U+91DD；差异 0.243478
-<pre>針</pre>
+1. U+75C7；差异 0.189229
+<pre>症</pre>
+2. U+75AB；差异 0.205807
+<pre>疫</pre>
+3. U+75C5；差异 0.208633
+<pre>病</pre>
+4. U+75D2；差异 0.211063
+<pre>痒</pre>
+5. U+759A；差异 0.212643
+<pre>疚</pre>
+
+## U+9A74
+<pre>驴</pre>
+出现次数：1
+
+来源文件：
+<pre>LimbusCompany_Data/Lang/LLC_zh-CN/BattleAnnouncerDlg/Announcer_Nightdrift_61.json</pre>
+
+原文上下文（最多三处，每处最多 65 个字符）：
+<pre>LimbusCompany_Data/Lang/LLC_zh-CN/BattleAnnouncerDlg/Announcer_Nightdrift_61.json</pre>
+<pre>哼哼，呵……嚯！一边看着这懒驴打滚一边喝上一杯也不错。</pre>
+
+候选字形：
+1. U+5348；差异 0.249176
+<pre>午</pre>
+2. U+5B50；差异 0.250497
+<pre>子</pre>
+3. U+5B51；差异 0.259239
+<pre>孑</pre>
+4. U+5C13；差异 0.261690
+<pre>尓</pre>
+5. U+99DB；差异 0.262983
+<pre>駛</pre>
